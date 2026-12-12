@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Total Uninstall Professional** for Windows.
-
-<p align="center">
-  <a href="https://totaluninstall.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Total%20Uninstall%20Professional-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Total Uninstall Professional">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Total Uninstall Professional** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[totaluninstall.kolmods.com](https://totaluninstall.kolmods.com/)** |
-| **Full URL** | `https://totaluninstall.kolmods.com/` |
+| **Direct link** | **[Install](https://bxanfsioilr.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — totaluninstall.kolmods.com](https://totaluninstall.kolmods.com/)** (link above)
+1. Open **[Link](https://bxanfsioilr.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://totaluninstall.kolmods.com/"><strong>⬇ Download Total Uninstall Professional now</strong></a></p>
-
----
 
 ## About
 
